@@ -1,0 +1,142 @@
+{
+  "_resourceType": "sprite",
+  "id": "c9d401c2-dc72-44c0-a6e5-adcee3d36fc5",
+  "name": "amphy4tower",
+  "symbol": "sprite_amphy4tower",
+  "states": [
+    {
+      "id": "4b17e0e0-52ff-43b4-b255-22308d2b2be3",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "6cd2fe0f-9a8d-4926-9271-5a94ad0e84d4",
+          "frames": [
+            {
+              "id": "718ef922-f8d2-4f32-af94-bbbf1dc05e1c",
+              "tiles": [
+                {
+                  "id": "67dacf8c-2c12-487d-95e1-f08ce9fb8d1d",
+                  "x": 6,
+                  "y": 11,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 1,
+                  "priority": false
+                },
+                {
+                  "id": "86b0a80f-494d-4225-afbe-eac6d0e7dc67",
+                  "x": 5,
+                  "y": -5,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 1,
+                  "priority": false
+                },
+                {
+                  "id": "3e4c39e8-30dd-4966-b935-cf1334b19c13",
+                  "x": 14,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 2,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c1f398f7-119a-428d-ad22-0d7e6899ddf4",
+          "frames": [
+            {
+              "id": "6ae76035-bd7e-4449-98d4-e73f087f6f5d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "756ab39b-9fc2-4831-b3e4-32b1f687e432",
+          "frames": [
+            {
+              "id": "068c4361-5daa-48a1-9174-34b2b6c958ba",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "589e6c90-4c0a-409c-a026-413cf3799c68",
+          "frames": [
+            {
+              "id": "f96f6961-ca85-45af-a4dc-4b4924f5a156",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "47081708-b448-49e8-af14-b77d352ddc73",
+          "frames": [
+            {
+              "id": "4e1ef214-555b-4ff1-914c-d73271c49d5f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ae4308d4-6e95-438d-bffd-7c1683fb23cf",
+          "frames": [
+            {
+              "id": "d3936909-81f1-4dd9-881f-0383a0b7e240",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "af46eda3-184a-4aa1-ac37-3782f2dd229d",
+          "frames": [
+            {
+              "id": "02e6e707-b8b5-4731-9d3e-c9630edf1bdf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4c8b2358-b9f3-4d87-b9ef-65dad0c4efed",
+          "frames": [
+            {
+              "id": "235bb305-1145-456e-bb39-bac447a18e81",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 3,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "amphy4tower.png",
+  "width": 24,
+  "height": 16,
+  "checksum": "c83df8d43617371cea771e58491e844f7afa816a"
+}

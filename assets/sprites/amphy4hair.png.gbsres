@@ -1,0 +1,142 @@
+{
+  "_resourceType": "sprite",
+  "id": "e0683cc4-e0a0-4ec0-903c-e8b71eaa5e7e",
+  "name": "amphy4hair",
+  "symbol": "sprite_amphy4hair",
+  "states": [
+    {
+      "id": "f8c05806-0b22-4e57-90c3-d24ead826378",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "17c3a503-6179-43a7-a362-4b07a06a92a6",
+          "frames": [
+            {
+              "id": "d62094d4-529a-44de-a993-7e15fd8fe928",
+              "tiles": [
+                {
+                  "id": "15c1a355-6cd0-40ae-bb5e-0eabe337fb99",
+                  "x": -11,
+                  "y": 2,
+                  "sliceX": 0,
+                  "sliceY": -8,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "e5db029e-faaf-476f-a13e-fbb45d17a0e2",
+                  "x": -3,
+                  "y": 2,
+                  "sliceX": 8,
+                  "sliceY": -8,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "4f7ba71b-6f87-49f9-9f01-3cf0e03308c5",
+                  "x": 22,
+                  "y": 9,
+                  "sliceX": 16,
+                  "sliceY": -8,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4d051479-0ef5-4d2a-99a9-df60b0f8c6ba",
+          "frames": [
+            {
+              "id": "73a29896-8c4e-49f9-8094-1785adff52a1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7c3425aa-6101-490d-8566-4bc05e530cd6",
+          "frames": [
+            {
+              "id": "daf92058-08f0-4c43-bdab-9c5ee33f7543",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "32ff6f62-5602-41bd-943d-b6ad958e320e",
+          "frames": [
+            {
+              "id": "627b55bf-86b6-4035-b0b1-1c1bdf8b0b07",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f9b13ce7-f9e9-49d4-bce1-c80b4825f913",
+          "frames": [
+            {
+              "id": "1844071f-b274-4444-951b-5e43002037ca",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "83e8e8db-2bd9-436f-bc53-3d83f2015b94",
+          "frames": [
+            {
+              "id": "356f9a96-e426-4ceb-9d73-dc891054e8d8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "46765506-658f-4de4-9b8f-3bf38cf4c16b",
+          "frames": [
+            {
+              "id": "93defa59-63a4-4ecf-bbef-16bebead9793",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "502d0ed7-6610-42cb-914d-3efbc69aaad8",
+          "frames": [
+            {
+              "id": "19412bc0-4035-4fad-8721-534e164f0fdc",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 3,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 48,
+  "canvasHeight": 24,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "amphy4hair.png",
+  "width": 24,
+  "height": 8,
+  "checksum": "ec6c534528a075108137cbbc5b2f6d395b8b7cad"
+}

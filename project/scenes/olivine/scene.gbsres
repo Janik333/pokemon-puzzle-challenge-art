@@ -1,0 +1,84 @@
+{
+  "_resourceType": "scene",
+  "id": "672ecdb2-72ca-4265-b4fe-aaa202d62eee",
+  "_index": 0,
+  "name": "Olivine",
+  "backgroundId": "29d12581-c579-45b7-9b94-022710350372",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "9f7777da-a54e-40a2-b5f5-a7aedddad637",
+    "2634dda5-3e72-490a-b5d4-4bcbd41da7b8",
+    "6c865774-9593-4111-a64d-55bc12da0267",
+    "b07c7240-ae1a-4275-9811-dcdfdb03c63a",
+    "28a78864-370f-418e-afef-716e71d1cd08",
+    "dmg",
+    "",
+    "1617b271-5317-4a29-93b6-d35a9a9f8470"
+  ],
+  "spritePaletteIds": [
+    "57e8e599-ebb5-463e-944e-3e37ebf31974",
+    "e446ac8a-2d5d-4e71-ade7-82cb38e8153d",
+    "5ab1405f-08fc-414d-b1f8-5551b62e5834",
+    "dmg",
+    "dmg",
+    "dmg",
+    "dmg",
+    "dmg"
+  ],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_1",
+  "x": 140,
+  "y": 63,
+  "script": [
+    {
+      "command": "PT_EVENT_SET_GRADIENT",
+      "args": {
+        "r0": 19,
+        "g0": 27,
+        "b0": 31,
+        "r1": 30,
+        "g1": 31,
+        "b1": 31,
+        "startY": 32,
+        "endY": 89
+      },
+      "id": "c9fc7dd6-a6fc-4bd4-bf0d-652eb96c2be3"
+    },
+    {
+      "command": "PT_EVENT_SET_GRADIENT",
+      "args": {
+        "r0": 27,
+        "g0": 24,
+        "b0": 31,
+        "r1": 19,
+        "g1": 17,
+        "b1": 31,
+        "slot": 2,
+        "startY": 90,
+        "endY": 112
+      },
+      "id": "fbab17be-fa16-4e09-a307-2f5a5edc8d08"
+    },
+    {
+      "command": "PT_EVENT_ENABLE_GRADIENT_FX",
+      "args": {},
+      "id": "1f7b239e-14ea-49c6-bc40-f56836fafde3"
+    },
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "e3156bc5-1322-478c-bfb0-160a100b67d3"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "581d34d0-9591-4e6e-a609-1d94f203b0cd"
+}
