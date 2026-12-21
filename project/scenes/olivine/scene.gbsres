@@ -15,7 +15,7 @@
     "6c865774-9593-4111-a64d-55bc12da0267",
     "b07c7240-ae1a-4275-9811-dcdfdb03c63a",
     "28a78864-370f-418e-afef-716e71d1cd08",
-    "dmg",
+    "c67cb005-3470-4cf9-aaa7-59914e869540",
     "",
     "1617b271-5317-4a29-93b6-d35a9a9f8470"
   ],
@@ -36,38 +36,39 @@
   "y": 63,
   "script": [
     {
-      "command": "PT_EVENT_SET_GRADIENT",
+      "command": "SLC_EVENT_SET_COLOR",
       "args": {
+        "startY": 32,
+        "gradient": true,
+        "endY": 89,
         "r0": 19,
         "g0": 27,
         "b0": 31,
         "r1": 30,
         "g1": 31,
-        "b1": 31,
-        "startY": 32,
-        "endY": 89
+        "b1": 31
       },
-      "id": "c9fc7dd6-a6fc-4bd4-bf0d-652eb96c2be3"
+      "id": "a78c493e-af0b-42aa-b19e-9baaa730a6e8"
     },
     {
-      "command": "PT_EVENT_SET_GRADIENT",
+      "command": "SLC_EVENT_SET_COLOR",
       "args": {
-        "r0": 27,
+        "startY": 97,
+        "gradient": true,
+        "endY": 112,
+        "r0": 24,
         "g0": 24,
         "b0": 31,
         "r1": 19,
         "g1": 17,
-        "b1": 31,
-        "slot": 2,
-        "startY": 90,
-        "endY": 112
+        "b1": 31
       },
-      "id": "fbab17be-fa16-4e09-a307-2f5a5edc8d08"
+      "id": "8672edf7-d5f4-49d0-8347-231b363057d2"
     },
     {
-      "command": "PT_EVENT_ENABLE_GRADIENT_FX",
+      "command": "SLC_EVENT_ENABLE",
       "args": {},
-      "id": "1f7b239e-14ea-49c6-bc40-f56836fafde3"
+      "id": "2290e85a-e996-4335-b6f0-0548958de25a"
     },
     {
       "command": "EVENT_ACTOR_DEACTIVATE",

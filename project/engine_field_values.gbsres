@@ -44,6 +44,18 @@
     {
       "id": "REPLACE_PALETTE_4",
       "value": 1
+    },
+    {
+      "id": "SLC_BG_PALETTE_1",
+      "value": 0
+    },
+    {
+      "id": "SLC_BG_PALETTE_2",
+      "value": 0
+    },
+    {
+      "id": "SLC_BG_PALETTE_5",
+      "value": 1
     }
   ]
 }

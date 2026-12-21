@@ -1,0 +1,13 @@
+{
+  "type": "enginePlugin",
+  "name": "Scanline Colors",
+  "author": "Janik",
+  "url": "https://github.com/Janik333/scanline-colors",
+  "license": "MIT",
+  "description": "Changes Game Boy Color palette colors part-way down the screen: smooth vertical gradients or hard color changes at any scanline.\nRequires GB Studio 4.3. While the effect is enabled, parallax scrolling, dialogue or menus drawn over the scene, Logo scene splits and other scanline plugins don't work in that scene; with it off they work as normal.\nHow to Use:\n- Use Set Scanline Color for each change: pick Start Y (0-143) and a From color. Tick Gradient to fade to the To color by End Y; untick it for a hard change. The color is held until the next change. Setting the same Start Y again replaces that change (up to 16 at once; further Set events are ignored until you Clear some).\n- Use Clear Scanline Colors to remove all changes or the one at a given Start Y.\n- Use Enable Scanline Colors to turn it on. Changing scene turns it off; your changes are kept.\n- In Project Settings > Scanline Colors choose which palette color (1-4) and which background and sprite palettes are changed. These are fixed at build time for speed.\n- Use Disable Scanline Colors to turn it off and restore the scene's palette colors.\n- Color changes are at least 2 scanlines apart; closer ones are merged.\nBased on Background Gradient FX by Pau Tomàs (MIT License).",
+  "images": [
+    "screenshots/after.png"
+  ],
+  "version": "1.0.0",
+  "gbsVersion": ">=4.3.0"
+}

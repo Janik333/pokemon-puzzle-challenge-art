@@ -1,0 +1,159 @@
+{
+  "version": "4.3.0-e1",
+  "fields": [
+    {
+      "key": "SLC_COLOR",
+      "label": "Palette color to change",
+      "group": "Scanline Colors",
+      "type": "select",
+      "cType": "define",
+      "options": [
+        [
+          "0",
+          "Color 1 (Lightest)"
+        ],
+        [
+          "1",
+          "Color 2"
+        ],
+        [
+          "2",
+          "Color 3 (not on sprites)"
+        ],
+        [
+          "3",
+          "Color 4 (Darkest)"
+        ]
+      ],
+      "defaultValue": "0"
+    },
+    {
+      "key": "SLC_BG_PALETTE_1",
+      "label": "Background palette 1",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 1
+    },
+    {
+      "key": "SLC_BG_PALETTE_2",
+      "label": "Background palette 2",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 1
+    },
+    {
+      "key": "SLC_BG_PALETTE_3",
+      "label": "Background palette 3",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 1
+    },
+    {
+      "key": "SLC_BG_PALETTE_4",
+      "label": "Background palette 4",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 1
+    },
+    {
+      "key": "SLC_BG_PALETTE_5",
+      "label": "Background palette 5",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    },
+    {
+      "key": "SLC_BG_PALETTE_6",
+      "label": "Background palette 6",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    },
+    {
+      "key": "SLC_BG_PALETTE_7",
+      "label": "Background palette 7",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    },
+    {
+      "key": "SLC_BG_PALETTE_8",
+      "label": "Background palette 8 (UI)",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    },
+    {
+      "key": "SLC_OBJ_PALETTE_1",
+      "label": "Sprite palette 1",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    },
+    {
+      "key": "SLC_OBJ_PALETTE_2",
+      "label": "Sprite palette 2",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    },
+    {
+      "key": "SLC_OBJ_PALETTE_3",
+      "label": "Sprite palette 3",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    },
+    {
+      "key": "SLC_OBJ_PALETTE_4",
+      "label": "Sprite palette 4",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    },
+    {
+      "key": "SLC_OBJ_PALETTE_5",
+      "label": "Sprite palette 5",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    },
+    {
+      "key": "SLC_OBJ_PALETTE_6",
+      "label": "Sprite palette 6",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    },
+    {
+      "key": "SLC_OBJ_PALETTE_7",
+      "label": "Sprite palette 7",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    },
+    {
+      "key": "SLC_OBJ_PALETTE_8",
+      "label": "Sprite palette 8",
+      "group": "Scanline Colors",
+      "type": "checkbox",
+      "cType": "define",
+      "defaultValue": 0
+    }
+  ]
+}
